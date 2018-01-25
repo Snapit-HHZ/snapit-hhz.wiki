@@ -1,11 +1,11 @@
-<h1>For</h1>  vending machines manufacturers
+<h3>For</h3>  vending machines manufacturers
 
-<h1>Who</h1> want to differentiate themselves and to offer more value to their customers
+<h3>Who</h3> want to differentiate themselves and to offer more value to their customers
 
-<h1>Our</h1> product is the perfect add-on
+<h3>Our</h3> product is the perfect add-on
 
-<h1>That</h1> enables cashless payment and seamless shopping at vending machines
+<h3>That</h3> enables cashless payment and seamless shopping at vending machines
 
-<h1>Unlike</h1> ordinary vending machines
+<h3>Unlike</h3> ordinary vending machines
 
-<h1>Our product</h1> makes you feel like home.
+<h3>Our product</h3> makes you feel like home.

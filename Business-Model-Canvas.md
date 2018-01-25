@@ -10,12 +10,13 @@
 			&nbsp;
 <p><span style="width: 10px;heigth: auto;font-size:14p;"><strong></strong><br>
 This is the business model canvas for our demo project.<br></p></span>
-![](https://user-images.githubusercontent.com/12093969/35391222-54a87cf8-01de-11e8-94e7-234267ebff58.jpg)
+
+
 
 
 <strong>If you have comments on our canvas, please contact us.</strong></span></p>
 </table>
 </tbody>
 </tr>
-
+![](https://user-images.githubusercontent.com/12093969/35391222-54a87cf8-01de-11e8-94e7-234267ebff58.jpg)
 

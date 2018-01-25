@@ -6,9 +6,9 @@
 	<tr>
 	<td align="left" style="overflow: hidden; width: 100%;" valign="top">
 	<p style="text-align: left;"><span style="font-family:arial,helvetica,sans-serif;"># S N A P I T  |  H H Z </span></p>
-<h1 dir="ltr"><span style="font-size:38px;letter-spacing:-1px;line-height:50px;">Project Preparation & Setup</span></h1>
+<h1 dir="ltr"><span style="font-size:38px;letter-spacing:-1px;line-height:50px;">Business Model Canvas</span></h1>
 			&nbsp;
-<p><span style="width: 10px;heigth: auto;font-size:14p;"><strong>Business Model Canvas </strong><br>
+<p><span style="width: 10px;heigth: auto;font-size:14p;"><strong></strong><br>
 This is the business model canvas for our demo project.<br>
 ![](https://user-images.githubusercontent.com/12093969/35391222-54a87cf8-01de-11e8-94e7-234267ebff58.jpg)
 </span></p>

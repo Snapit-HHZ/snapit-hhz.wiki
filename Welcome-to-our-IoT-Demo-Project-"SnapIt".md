@@ -9,7 +9,7 @@
 <h1 dir="ltr"><span style="font-size:38px;letter-spacing:-1px;line-height:50px;">Welcome to our IoT Demo Project</span></h1>
 			&nbsp;
 <p><span style="width: 10px;heigth: auto;font-size:14p;"><strong>"SnapIt" </strong><br>
-We study Digital Business Management at the Herman Hollerith centre in Reutlingen.<br> This is a project of our IoT Course, wehre we got the task to design and demonstrate an IoT case. <br>
+We study Digital Business Management at the Herman Hollerith centre in Reutlingen.<br> This is a project of our IoT course. We got the task to design and demonstrate an IoT case. <br>
 During a brainstorming session we came up with lots of ideas. <br> However, we were limited to something that we could show inside our class room. <br>Talking about bigger and smaller problems in our daily life, we came up with the idea of reducing the process <br>steps when you buy a drink. We thought that the world would be so much easier, if you could just snap your drink & go!</span></p>
 
 <p>

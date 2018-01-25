@@ -1,5 +1,5 @@
-This is our elevator pitch:
-<br>
+<p>This is our elevator pitch:
+<br><br>
 <strong>For</strong>  vending machines manufacturers
 
 <strong>Who</strong> want to differentiate themselves and to offer more value to their customers
@@ -11,3 +11,4 @@ This is our elevator pitch:
 <strong>Unlike</strong> ordinary vending machines
 
 <strong>Our product</strong> makes you feel like home.
+</p>

@@ -1,3 +1,5 @@
+This is our elevator pitch:
+<br>
 <strong>For</strong>  vending machines manufacturers
 
 <strong>Who</strong> want to differentiate themselves and to offer more value to their customers

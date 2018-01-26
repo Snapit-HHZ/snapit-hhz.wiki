@@ -23,9 +23,7 @@ Unfortunately we are not programmers, so we have to improvise a little bit durin
 * our "things": the intelligent objects<br>
 * a system architecture concept<br>
 * the business view on the case<br><br>
-<strong> On the following pages of this wiki you will learn more about our idea of <b>SnapIt</b> - we hope you like it!</strong></span><br><br>
-(![](https://user-images.githubusercontent.com/33895855/35458797-0bf1acb8-02de-11e8-99ef-7cc2e1cf3a0d.jpg))
-</p>
+<strong> On the following pages of this wiki you will learn more about our idea of <b>SnapIt</b> - we hope you like it!</strong></span></p>
 </table>
 </tbody>
 </tr>

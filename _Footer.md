@@ -1,1 +1,1 @@
-Snapit Documentation _by Anjo Elsner, Melanie Exner-Stöhr, Melissa Hanke, Daniela Roth, Paula Schmelzer_
+SnapIt Documentation _by Anjo Elsner, Melanie Exner-Stöhr, Melissa Hanke, Daniela Roth, Paula Schmelzer_

@@ -9,7 +9,7 @@
 <h1 dir="ltr"><span style="font-size:38px;letter-spacing:-1px;line-height:50px;">Project Organisation</span></h1>
 			&nbsp;
 <p><span style="width: 10px;heigth: auto;font-size:14p;"><strong>"Team" </strong><br>
-The team consisted of the following team members: <br>
+The team consists of the following team members: <br>
 * Anjo Elsner<br>
 * Melanie Exner-Stöhr<br>
 * Melissa Hanke<br>

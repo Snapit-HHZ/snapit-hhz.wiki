@@ -1,4 +1,4 @@
-###[Snapit-HHZ Wiki](https://github.com/Snapit-HHZ/snapit-hhz/wiki)<br>
+## [Snapit-HHZ Wiki](https://github.com/Snapit-HHZ/snapit-hhz/wiki)<br>
 [Organisation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Organisation)
 
 ## Approach and Strategy

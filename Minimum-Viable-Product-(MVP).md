@@ -1,1 +1,3 @@
-The MVP is the smallest product release which successfully delivers the desired services.
+Eric Ries defined MVP as follows "Is that version of a new product which allows a team to collect the maximum of validated learning about the customers with the least effort."<br><br>
+The MVP for SnapIt must therefore fulfil the essential use cases of the customers, so that a maximum of experience can be gained for a second iteration.
+![](https://user-images.githubusercontent.com/33895855/35459794-e7924586-02e1-11e8-8dac-c8c47639329b.jpg)

@@ -1,0 +1,1 @@
+The MVP is the smallest product release which successfully delivers the desired results.

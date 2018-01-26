@@ -12,5 +12,5 @@
 ## Architecure
 [SnapIt Architecture](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Snapit-Architecture)
 
-##Prototype 
+## Prototype 
 [Mock-Ups](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Mock-Ups)

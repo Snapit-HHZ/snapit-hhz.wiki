@@ -1,4 +1,5 @@
-[Snapit-HHZ Wiki](https://github.com/Snapit-HHZ/snapit-hhz/wiki)
+###[Snapit-HHZ Wiki](https://github.com/Snapit-HHZ/snapit-hhz/wiki)<br>
+[Organisation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Organisation)
 
 ## Approach and Strategy
 [Buisness Model Canvas](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Business-Model-Canvas) <br>

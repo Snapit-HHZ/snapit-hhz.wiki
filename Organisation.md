@@ -6,10 +6,10 @@
 	<tr>
 	<td align="left" style="overflow: hidden; width: 100%;" valign="top">
 	<p style="text-align: left;"><span style="font-family:arial,helvetica,sans-serif;"># S N A P I T  |  H H Z </span></p>
-<h1 dir="ltr"><span style="font-size:38px;letter-spacing:-1px;line-height:50px;">Welcome to our IoT vendor machine SnapIt</span></h1>
+<h1 dir="ltr"><span style="font-size:38px;letter-spacing:-1px;line-height:50px;">Project Organisation</span></h1>
 			&nbsp;
 <p><span style="width: 10px;heigth: auto;font-size:14p;"><strong>"SnapIt" </strong><br>
-The team consisted of the following team members:
+The team consisted of the following team members: <br>
 * Anjo Elsner
 * Melanie Exner-Stöhr
 * Melissa Hanke

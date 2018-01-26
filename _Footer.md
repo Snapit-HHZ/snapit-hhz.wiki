@@ -1,0 +1,1 @@
+Snapit Documentation by Anjo Elsner, Melanie Exner-Stöhr, Melissa Hanke, Daniela Roth, Paula Schmelzer

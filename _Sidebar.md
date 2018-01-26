@@ -4,3 +4,8 @@
 [Buisness Model Canvas](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Business-Model-Canvas) <br>
 [Elevator Pitch](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Elevator-Pitch) <br>
 [Value Proposition Canvas](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Value-Proposition-Canvas)
+
+## Architecure
+
+
+## Demo

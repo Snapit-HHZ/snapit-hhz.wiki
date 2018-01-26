@@ -5,6 +5,7 @@
 [Elevator Pitch](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Elevator-Pitch) <br>
 [Value Proposition Canvas](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Value-Proposition-Canvas) <br>
 [User Story Mapping](https://github.com/Snapit-HHZ/snapit-hhz/wiki/User-Story-Mapping)<br>
+[MVP](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Minimum-Viable-Product-(MVP))
 
 ## Architecure
 

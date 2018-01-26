@@ -18,7 +18,8 @@ During a brainstorming session we came up with lots of ideas. However, we were l
 <br>
 <br><p><span style="width: 10px;heigth: auto;font-size:14p;"><strong>Setting it up </strong><br>
 So after we had the idea of SnapIt, the next step was to think about how we could demonstrate the use case and the functionality of it. The idea behind SnapIt is to simply grab a drink from the vending machine, but how do you authenticate? How is the taking of a drink detected? How does the billing process work? <br><br>The vending machine itself is constructed like a conventional refrigerator with a glass door, so that the buyer can immediately recognize the products. The door can only be opened by verified persons. Authentication should be as seamless as possible, so we thought that this could be done via NFC (near field communication) or smartwatch. The removal of a drink is tracked by the fact that a barcode scanner is installed around the frame of the door. Billing of the drink is then also carried out via NFC.<br><br>
-![How SnapIt works](https://user-images.githubusercontent.com/33895855/35458797-0bf1acb8-02de-11e8-99ef-7cc2e1cf3a0d.jpg)<br><br>
+![How SnapIt works](https://user-images.githubusercontent.com/33895855/35458797-0bf1acb8-02de-11e8-99ef-7cc2e1cf3a0d.jpg)
+<br><br>
 Unfortunately we are not programmers, so we have to improvise a little bit during the implementation of the prototype. Therefore we use a smartwatch to scan a QR code to simulate the authentication and billing process. In addition, we need for the task definition:<br>
 * mockups to sketch the application<br>
 * our "things": the intelligent objects<br>

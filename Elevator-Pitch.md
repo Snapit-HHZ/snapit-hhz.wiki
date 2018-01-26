@@ -21,7 +21,8 @@
 
 <strong>Unlike</strong> ordinary vending machines
 
-<strong>Our product</strong> makes you feel like home.
+<strong>Our product</strong> makes you feel like home.<br><br>
+![](https://user-images.githubusercontent.com/33895855/35459296-cb7da392-02df-11e8-999b-09f8543be56a.PNG)
 </p></span></p>
 </table>
 </tbody>

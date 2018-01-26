@@ -9,7 +9,7 @@
 [MVP](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Minimum-Viable-Product-(MVP))
 
 ## Architecure
-
+[Snapit Architecture](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Snapit-Architecture)
 
 ## Demo
 [Mock-Ups](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Mock-Ups)

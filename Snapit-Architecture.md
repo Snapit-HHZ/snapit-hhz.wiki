@@ -31,3 +31,12 @@ Living Labs
 
 A Living Lab is a research and innovation concept. Users are not only testers. The core of the concept is that users, designers, and other stakeholders actively participate in the co-creation process, development and testing of new products and services. The idea of the concept is to connect the innovation and research process
 
+Our living lab process look like this:
+
+1. Co-Creation: During a brainstorming session, each team member came up with an innovative idea fo a digital service 
+
+2. Exploration: 
+
+3. Experimentation: 
+
+4. Evaluation: 

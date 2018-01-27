@@ -14,6 +14,7 @@
 
 IoT process data streams
 Barcode Reader
+NFC Reader
 
 IoT invokes actuating services
 door opener

@@ -12,9 +12,12 @@
 * System states must be comprehensible for the user
 * Confirmability vs invisibility
 
+
+
 IoT process data streams
 Barcode Reader
 NFC Reader
 
 IoT invokes actuating services
 door opener
+Status LED

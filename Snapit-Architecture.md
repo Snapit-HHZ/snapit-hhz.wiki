@@ -21,3 +21,6 @@ NFC Reader
 IoT invokes actuating services
 door opener
 Status LED
+
+
+fridge as Smart Object

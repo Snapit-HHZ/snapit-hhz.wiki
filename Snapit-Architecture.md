@@ -12,9 +12,7 @@
 * System states must be comprehensible for the user
 * Confirmability vs invisibility
 
-[Architecture](https://user-images.githubusercontent.com/33895792/35475614-ec026f86-03a1-11e8-8ce3-049f15123123.jpg)
-
-
+![](https://user-images.githubusercontent.com/33895792/35475614-ec026f86-03a1-11e8-8ce3-049f15123123.jpg)
 
 IoT process data streams
 Barcode Reader

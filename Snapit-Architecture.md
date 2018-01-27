@@ -29,5 +29,5 @@ fridge as Smart Object
 
 Living Labs 
 
-A Living Lab is a research and innovation concept. Users are not only testers. The core of the concept is that users, designers, and other stakeholders actively participate in the co-creation process, development and testing of new products and services.
+A Living Lab is a research and innovation concept. Users are not only testers. The core of the concept is that users, designers, and other stakeholders actively participate in the co-creation process, development and testing of new products and services. The idea of the concept is to connect the innovation and research process
 

@@ -33,10 +33,12 @@ The user can authenticate to the system via NFC. NFC stands for near-field commu
 _Barcode Reader_ <br>
 
 
+
+
+
 IoT invokes actuating services
 door opener
 Status LED
 
 
 
-fdgg

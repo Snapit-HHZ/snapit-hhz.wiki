@@ -41,6 +41,8 @@ The sensors like the NFC Reader collect information and send it to the Snapit ap
 _Relay_ <br>
 The NFC Reader identify the NFC Tag of the Smartwatch and send this information to the SnapIt application. The application checks if the person is valid and send the door open command back to the relay of the fridge.
 
-_Display_
+_Display_ <br>
 The display, integrated in the door of the fridge, shows the system state. The user sees whether he is authenticated or whether the payment is done.
 
+### Sensors and Actuator for a later version
+In a later Version of SnapIt a reed contact (sensor) can be used to detect wether the door is oben or closed and than trigger an alarm.  

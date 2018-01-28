@@ -32,7 +32,7 @@ NFC stands for near-field communication. The standards and protocols of the NFC 
 > Source [https://www.fakir.it/unterschied-rfid-und-nfc-eine-kurze-erklaerung/]
 
 _Barcode Reader_ <br>
-
+The removal of a product is recorded by a barcode reader.
 
 
 

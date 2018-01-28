@@ -16,7 +16,7 @@
 
 ## The Architecture
 
-![](https://user-images.githubusercontent.com/33895792/35475614-ec026f86-03a1-11e8-8ce3-049f15123123.jpg)
+![](https://user-images.githubusercontent.com/33895792/35484747-a2bf06f0-0454-11e8-994e-11726b40c20d.png)
 
 
 ### Components
@@ -44,5 +44,16 @@ The NFC Reader identify the NFC Tag of the Smartwatch and send this information 
 _Display_ <br>
 The display, integrated in the door of the fridge, shows the system state. The user sees whether he is authenticated or whether the payment is done.
 
-### Sensors and Actuator for a later version
-In a later Version of SnapIt a reed contact (sensor) can be used to detect wether the door is oben or closed and than trigger an alarm.  
+**Sensors and Actuator for a later version**
+In a later Version of SnapIt a reed contact (sensor) can be used to detect wether the door is oben or closed and than trigger an alarm. A Buzzer (actuator) can be used to draw attention to a case of fraud or system failure.
+
+**IoT Plattform** <br>
+IoT platforms are the middleware between devices and applications. The core functions of an IoT Plattform are the device management, organization and operation of business logic, event handling, process engine and integration of external services. <br>
+Source [http://kfrusrv1.reutlingen-niversity.de/moodle/pluginfile.php/14559/mod_resource/content/2/08_IoT_Plattformen.pdf] <br>
+
+Possible IoT plattforms are the 
+* Bosch IoT Suite https://www.bosch-iot-suite.com/
+* IBM Bluemix https://console.bluemix.net/
+
+**Gateway ** <br>
+The IoT Gateway allows to exchange data between the fridge and the IoT plattform. So the gateways perform several functions such as device connectivity, protocol translation, data filtering and security. For the prototype the gateway application can run for example on a Raspberry Pi. (should be discussed with the development team)

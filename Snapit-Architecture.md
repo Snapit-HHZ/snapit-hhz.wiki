@@ -32,8 +32,8 @@ NFC stands for near-field communication. The standards and protocols of the NFC 
 > Source [https://www.fakir.it/unterschied-rfid-und-nfc-eine-kurze-erklaerung/]
 
 _Barcode Reader_ <br>
-The removal of a product is recorded by a barcode reader.
-
+Each product must have a barcode printed on it.The removal of a product is recorded by a barcode reader. The barcode reader has to be able to read moving barcodes. The recognition of these barcodes is purely optical.
+What is happend when the barcode is hidden? This point should be discussed and tested in the experimentation phase. Maybe another sensor is better for tracking the removal of a product. The use of a weight sensor or RFID reader should be checked
 
 
 

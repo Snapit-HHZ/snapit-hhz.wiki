@@ -37,7 +37,7 @@ A definition of a living
 Source (http://www.alcotra-innovation.eu/progetto/doc/Short_guide_on_Living_Labs_and_some_good_practices.pdf)
 
 
-Our living lab process look like this:
+Our living lab process looks like this:
 
 1. Co-Creation: During a brainstorming session, each team member came up with an innovative idea fo a digital service 
 

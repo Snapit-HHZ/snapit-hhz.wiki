@@ -38,7 +38,7 @@ What is happend when the barcode is hidden? This point should be discussed and t
 **Actuator** <br>
 The sensors like the NFC Reader collect information and send it to the Snapit application, where a decision is made and a corresponding command in response to this detected Input is sent back to an actuator.
 
-_Relay_
+_Relay_ <br>
 The NFC Reader identify the NFC Tag of the Smartwatch and send this information to the SnapIt application. The application checks if the person is valid and send the door open command back to the relay of the fridge.
 
 

@@ -15,6 +15,8 @@ The team consists of the following team members: <br>
 * Melissa Hanke<br>
 * Daniela Roth<br>
 * Paula Schmelzer<br>
+
+Paula and Anjo took on the role of CEO and developed a business model and the value proposition canvas. Melissa is our art director and UX / UI expert. She's responsible for mock-ups and user guidance. Melanie and Daniela are the product owners and are responsible for system architecture, user stories and MVP.
 </tr>
 </tbody>
 </table>

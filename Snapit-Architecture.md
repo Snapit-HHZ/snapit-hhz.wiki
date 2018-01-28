@@ -40,5 +40,9 @@ Possible IoT plattforms are the
 * Bosch IoT Suite https://www.bosch-iot-suite.com/
 * IBM Bluemix https://console.bluemix.net/
 
-**Gateway ** <br>
+**Gateway** <br>
 The IoT Gateway allows to exchange data between the fridge and the IoT plattform. So the gateways perform several functions such as device connectivity, protocol translation, data filtering and security. For the prototype the gateway application can run for example on a Raspberry Pi. (should be discussed with the development team)
+
+**Mobile Web Appplication** <br>
+The mobile web application allows the user to register and gives him an overview of the purchases made. For the design of the MVP and the prototype we focused on the interaction of the user with the fridge.
+

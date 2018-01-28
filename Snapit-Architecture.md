@@ -26,7 +26,8 @@ The SnapIt architecture consists of different compontents
 Sensors are used to transfer the fridge into a smart Object. In this project only physical sensors were applied and used as data sources.
 
 _NFC Reader:_ <br>
-The door of the fridge can only be opened by verified persons. So the user can authenticate to the fridge via NFC. On this wasy the system is able to track which user wants to take a product out of the fridge. NFC stands for near-field communication. The standards and protocols of the NFC format is based on RFID Standards. The use case of NFC are secure communication operations. <br>
+The door of the fridge can only be opened by verified persons. The user can authenticate to the fridge via NFC. On this way the system is able to track which user wants to take a product out of the fridge. <br>
+NFC stands for near-field communication. The standards and protocols of the NFC format is based on RFID Standards. The use case of NFC are secure communication operations. <br>
 
 > Source [https://www.fakir.it/unterschied-rfid-und-nfc-eine-kurze-erklaerung/]
 

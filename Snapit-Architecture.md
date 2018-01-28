@@ -36,6 +36,7 @@ Each product must have a barcode printed on it.The removal of a product is recor
 What is happend when the barcode is hidden? This point should be discussed and tested in the experimentation phase. Maybe another sensor is better for tracking the removal of a product. The use of a weight sensor or RFID reader should be checked
 
 **Actuator** <br>
+The sensors like the NFC Reader collect information and send it to the Snapit application, where a decision is made and a corresponding command in response to this detected Input is sent back to an actuator.
 
 _Relay_
 

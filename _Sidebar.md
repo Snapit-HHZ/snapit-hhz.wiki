@@ -1,6 +1,7 @@
 ## [SnapIt-HHZ Wiki](https://github.com/SnapIt-HHZ/snapit-hhz/wiki)<br>
+[Organisation](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Organisation)<br>
+[Living Lab](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Living-Labs)<br>
 [How SnapIt Works](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/how-snapIt-works)<br>
-[Organisation](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Organisation)
 
 ## Approach and Strategy
 [Business Model Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Business-Model-Canvas) <br>

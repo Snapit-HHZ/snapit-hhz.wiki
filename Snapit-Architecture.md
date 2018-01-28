@@ -12,7 +12,14 @@
 * System states must be comprehensible for the user
 * Confirmability vs invisibility
 
+## The Architecture
+
 ![](https://user-images.githubusercontent.com/33895792/35475614-ec026f86-03a1-11e8-8ce3-049f15123123.jpg)
+
+
+### components
+The SnapIt architecture consists of different compontents
+
 
 IoT process data streams
 Barcode Reader

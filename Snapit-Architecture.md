@@ -17,13 +17,17 @@
 ![](https://user-images.githubusercontent.com/33895792/35475614-ec026f86-03a1-11e8-8ce3-049f15123123.jpg)
 
 
-### components
+### Components
 The SnapIt architecture consists of different compontents
 
+**Sensors**
+Sensors are used to transfer the fridge into a smart Object. In this project only physical sensors were applied and used as data sources.
 
-IoT process data streams
-Barcode Reader
-NFC Reader
+_NFC Reader:_ <br>
+
+
+_Barcode Reader_ <br>
+
 
 IoT invokes actuating services
 door opener

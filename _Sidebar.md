@@ -5,6 +5,7 @@
 ## [Co-creation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Co-creation) <br>
 [Business Model Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Business-Model-Canvas) <br>
 [Elevator Pitch](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/Elevator-Pitch) <br>
+[Product Vision Board of SnapIt](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Product-Vision-Board-of-SnapIT)<br>
 [Persona](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Persona)<br>
 [Value Proposition Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Value-Proposition-Canvas) <br>
 [User Story Mapping](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/User-Story-Mapping)<br>

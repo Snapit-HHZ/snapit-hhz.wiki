@@ -11,6 +11,6 @@ requirement, defined in the dictionary as something that is mandatory or obligat
 absolutism and permanence, inhibitors for embracing change. And the word “requirement” is just plain wrong." (The Agile Samurai, 2010: p.97). <br><br> He therefore proposes to write the requirement in such a way that you can talk to your customer about it as so-called user stories. These should be written in a simple and non-technical language as possible.<br><br>For SnapIt we have defined a relatively short user story. We deliberately ignored the fraud detection points or vandalism for the minimum viable product, because the representation of these different cases for a prototype seemed too complex.<br><br>
 <div align="center">
 
-![](https://user-images.githubusercontent.com/33895855/35482701-7806a8c0-0439-11e8-81eb-833aeb20b54d.JPG)
+![](https://user-images.githubusercontent.com/33895792/35517139-dc8ddf00-050d-11e8-9384-d424d7f77f48.png)
 
 </div>

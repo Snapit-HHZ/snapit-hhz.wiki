@@ -6,16 +6,16 @@ For the definition of the services and application we tried to follow the design
 
 **Invisibility:**
 * Technology works in the background
-* There is no need for a separate graphical user interface (GUI) 
+* There is no need for a separate graphical user interface (GUI) <br>
 The authentication, product removal and payment service should be invisible for the user. There is no need for a graphical interphase in order to chose or purchase a product out of the vending machine.
 
 
 **Manual Override:**<br>
 * User intervention overrides automatic settings
-* Manual intervention must be recognized and accepted by the system 
+* Manual intervention must be recognized and accepted by the system <br>
 This principal is not respected out of the end users perspective for SnapIT.
 
 **Feedback**
 * System states must be comprehensible for the user
-* Confirmability vs invisibility
+* Confirmability vs invisibility <br>
 Feedback is being given through the display integrated to the glas door of the fridge. In addition to that SnapIT could in a later stage install other actuators like LEDs or audio.

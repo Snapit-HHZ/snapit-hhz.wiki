@@ -10,9 +10,9 @@ For the definition of the services and application we tried to follow the design
 The authentication, product removal and payment service should be invisible for the user. There is no need for a graphical interphase in order to chose or purchase a product out of the vending machine.
 
 
-**Manual Override:**
-User intervention overrides automatic settings
-Manual intervention must be recognized and accepted by the system 
+**Manual Override:**<br>
+* User intervention overrides automatic settings
+* Manual intervention must be recognized and accepted by the system 
 This principal is not respected out of the end users perspective for SnapIT.
 
 **Feedback**

@@ -1,5 +1,5 @@
 **Validation** <br>
-In this phase the prototype (MVP) schould be validated. The result shoud be that the implemented MVP is functional and provides the user added value.
+In this phase the prototype (MVP) should be validated. The result shoud be that the implemented MVP is functional and provides the user added value.
 
 Data analysis
 Conclusion

@@ -9,9 +9,11 @@
 [User Story Mapping](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/User-Story-Mapping)<br>
 [MVP](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Minimum-Viable-Product-(MVP))
 
+## [Exploration](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Exploration)
+[Mock-Ups](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Mock-Ups)
+
 ## Architecure
 [Design Principles](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Design-Principles)<br>
 [SnapIt Architecture](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Snapit-Architecture)
 
-## Prototype 
-[Mock-Ups](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Mock-Ups)
+ 

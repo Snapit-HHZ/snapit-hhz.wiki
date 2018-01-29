@@ -16,9 +16,7 @@
 [How SnapIt works](https://github.com/Snapit-HHZ/snapit-hhz/wiki/How-SnapIt-works)<br>
 
 
-
 ## [Experimentation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Experimentation)<br>
-[Design Principles](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Design-Principles)<br>
 [SnapIt Architecture](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Snapit-Architecture)<br>
 
  ## [Evaluation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation)

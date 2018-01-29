@@ -7,7 +7,6 @@ In order to detect whether an empty article is being returned, a weight sensor c
 All these considerations led to the first test of the prototype being limited to the essential functions in order to analyze the user behaviour.  <br>
 
 
-![](https://user-images.githubusercontent.com/33895792/35517145-e176ce46-050d-11e8-9c3d-ac35c60097d6.png)
-
+![](https://user-images.githubusercontent.com/33895792/35517681-7781e668-050f-11e8-9d11-6957eca6252f.png)
 
 

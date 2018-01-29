@@ -5,6 +5,7 @@
 ## [Co-creation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Co-creation) <br>
 [Business Model Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Business-Model-Canvas) <br>
 [Elevator Pitch](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/Elevator-Pitch) <br>
+[Persona](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Persona)<br>
 [Value Proposition Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Value-Proposition-Canvas) <br>
 [User Story Mapping](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/User-Story-Mapping)<br>
 
@@ -15,9 +16,9 @@
 
 
 
-## [Experimentation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Experimentation)
+## [Experimentation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Experimentation)<br>
 [Design Principles](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Design-Principles)<br>
-[SnapIt Architecture](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Snapit-Architecture)
+[SnapIt Architecture](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Snapit-Architecture)<br>
 
  ## [Evaluation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation)
 

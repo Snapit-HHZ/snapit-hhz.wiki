@@ -3,10 +3,10 @@
 [Living Lab](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Living-Labs)<br>
 
 ## [Co-creation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Co-creation) <br>
-[Business Model Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Business-Model-Canvas) <br>
 [Elevator Pitch](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/Elevator-Pitch) <br>
-[Product Vision Board of SnapIt](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Product-Vision-Board-of-SnapIT)<br>
 [Persona](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Persona)<br>
+[Business Model Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Business-Model-Canvas) <br>
+[Product Vision Board of SnapIt](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Product-Vision-Board-of-SnapIT)<br>
 [Value Proposition Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Value-Proposition-Canvas) <br>
 [User Story Mapping](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/User-Story-Mapping)<br>
 
@@ -16,9 +16,7 @@
 [MVP](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Minimum-Viable-Product-(MVP))<br>
 [How SnapIt works](https://github.com/Snapit-HHZ/snapit-hhz/wiki/How-SnapIt-works)<br>
 
-
 ## [Experimentation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Experimentation)<br>
 [SnapIt Architecture](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Snapit-Architecture)<br>
 
  ## [Evaluation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation)
-

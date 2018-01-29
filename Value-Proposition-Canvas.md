@@ -4,6 +4,6 @@ The second customer segment that we serve with our beverage vending machines are
 Our SnapIt technology helps customers (buyers of vending machines) who want to sell more drinks, because the purchase can be handled more easily and more or less like at home by avoiding the need to pay with card or cash and and thus they are different from their competitors.<br><br>
 <div align = center>
 
-![](https://user-images.githubusercontent.com/12093969/35390926-58792bb2-01dd-11e8-8559-35e2d59cdebf.jpg)
+![](https://user-images.githubusercontent.com/33895786/35512463-30023c48-0500-11e8-8c28-d168212cb5fe.png)
 
 </div>

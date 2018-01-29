@@ -6,4 +6,4 @@ Service: Authentication <br>
 
 
 Service: Product removal & automatic and cashless payment
- 
+ ![](https://user-images.githubusercontent.com/33895792/35513677-243f99c4-0504-11e8-9ab7-4ebbe70f05cf.png)

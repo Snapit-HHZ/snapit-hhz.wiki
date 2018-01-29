@@ -2,4 +2,4 @@ During a brainstorming session, each team member came up with an innovative idea
 
 We were inspired by the ideas of the IoT Institute. 
 
-Since all our ideas were equally good, we voted in order to decide which scenario we want to use for the concrete prototype. And the winner was SnapIt!
+Since all our ideas were interesting, we decide which scenario we want to use based on several factors. We took the problem setting into consideration, the market size and also conducted brief interviews to get feedback outside of our project group. We soon found out that the idea of SnapIT turned out to be the most promising idea. And that is why we chose SnapIT to be our business case.

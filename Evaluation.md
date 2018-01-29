@@ -1,7 +1,9 @@
 **Validation** <br>
-In this phase the prototype (MVP) should be validated. The result shoud be that the implemented MVP is functional and provides the user added value.
+In this phase the prototype (MVP) should be validated. The result shoud be that the implemented MVP is functional and provides the user added value. For a detailed evaluation, expert interviews should be performed.
 
-Data analysis
+**Data analysis**
+In this phases the collected data should be analyzed. 
+
 Conclusion
 
 For the next cycle following topics should be considered and tested:

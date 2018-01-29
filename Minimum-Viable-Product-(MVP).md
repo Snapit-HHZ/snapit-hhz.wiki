@@ -6,4 +6,3 @@ All these considerations led to the first test of the prototype being limited to
 
 
 
-![](https://user-images.githubusercontent.com/33895855/35482740-b959604c-0439-11e8-8bdf-8466e94792fc.jpg)

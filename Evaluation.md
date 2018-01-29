@@ -1,6 +1,6 @@
+**Validation** <br>
 In this phase the prototype (MVP) schould be validated
 
-Validation
 Data analysis
 Conclusion
 

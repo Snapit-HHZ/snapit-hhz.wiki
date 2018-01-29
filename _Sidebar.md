@@ -10,8 +10,8 @@
 
 ## [Exploration](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Exploration) <br>
 [Mock-Ups](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Mock-Ups) <br>
-[MVP](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Minimum-Viable-Product-(MVP))
-[How SnapIt works](https://github.com/Snapit-HHZ/snapit-hhz/wiki/How-SnapIt-works)
+[MVP](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Minimum-Viable-Product-(MVP))<br>
+[How SnapIt works](https://github.com/Snapit-HHZ/snapit-hhz/wiki/How-SnapIt-works)<br>
 
 
 

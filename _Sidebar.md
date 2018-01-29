@@ -2,7 +2,7 @@
 [Organisation](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Organisation)<br>
 [Living Lab](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Living-Labs)<br>
 
-## [Co-creation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Co-creation) <br>
+## [Co-Creation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Co-creation) <br>
 [Elevator Pitch](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/Elevator-Pitch) <br>
 [Persona](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Persona)<br>
 [Business Model Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Business-Model-Canvas) <br>

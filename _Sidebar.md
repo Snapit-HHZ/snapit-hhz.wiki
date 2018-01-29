@@ -10,6 +10,7 @@
 [User Story Mapping](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/User-Story-Mapping)<br>
 
 ## [Exploration](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Exploration) <br>
+[Test Platform Set-up](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Test-Platform-Set-up) <br>
 [Mock-Ups](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Mock-Ups) <br>
 [MVP](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Minimum-Viable-Product-(MVP))<br>
 [How SnapIt works](https://github.com/Snapit-HHZ/snapit-hhz/wiki/How-SnapIt-works)<br>

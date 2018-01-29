@@ -1,1 +1,1 @@
-Living Lab Setup
+The experimentation phase was set up as a living Lab. We set up an area in a business environment like context. 

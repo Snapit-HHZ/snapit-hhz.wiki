@@ -5,6 +5,8 @@ The MVP for SnapIt must therefore fulfil the essential use cases of the customer
 Solutions for vandalism should be tested in a later Version. Exmaple: <br> 
 In order to detect whether an empty article is being returned, a weight sensor could also be installed in the vending machines. RFID could be used to track whether the item is actually removed.<br><br>
 All these considerations led to the first test of the prototype being limited to the essential functions in order to analyze the user behaviour.  <br>
+
+
 ![](https://user-images.githubusercontent.com/33895792/35517145-e176ce46-050d-11e8-9c3d-ac35c60097d6.png)
 
 

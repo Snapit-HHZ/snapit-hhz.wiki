@@ -18,5 +18,6 @@ Our living lab process looks like this:
 2. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Exploration">Exploration</a> </strong>
 <br><br>
 3. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Experimentation">Experimentation</a> </strong>
-<br><br>4. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation">Evaluation</a> </strong>
+<br><br>
+4. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation">Evaluation</a> </strong>
 <br><br>

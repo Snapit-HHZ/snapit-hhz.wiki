@@ -1,1 +1,1 @@
-ss
+In this phase the prototype (MVP) schould be validated

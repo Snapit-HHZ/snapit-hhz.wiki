@@ -7,16 +7,16 @@ A Living Lab is a research and innovation concept. Users are not only testers. T
 <strong>A definition of a living Lab</strong> <br>
 "A Living Lab is collaboration of public-private-civic partnership in which stakeholders co-create new products, services, businesses and technologies in real life environments and virtual networks in multi-contextual spheres."
 
-Source (http://www.alcotra-innovation.eu/progetto/doc/Short_guide_on_Living_Labs_and_some_good_practices.pdf)
-
+Source: 
+<a href="http://www.alcotra-innovation.eu/progetto/doc/Short_guide_on_Living_Labs_and_some_good_practices.pdf">Alcotra Innovation</a>
 
 Our living lab process looks like this:
 
-1. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Co-creation">Co Creation</a>. </strong>
+1. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Co-creation">Co Creation</a> </strong>
 <br><br> 
 
-2. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Exploration">Exploration</a>. </strong>
+2. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Exploration">Exploration</a> </strong>
 <br><br>
-1. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Experimentation</a>. </strong>
-<br><br>1. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation">Evaluation</a>. </strong>
+3. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Experimentation">Experimentation</a> </strong>
+<br><br>4. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation">Evaluation</a> </strong>
 <br><br>

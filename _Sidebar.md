@@ -7,10 +7,12 @@
 [Elevator Pitch](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/Elevator-Pitch) <br>
 [Value Proposition Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Value-Proposition-Canvas) <br>
 [User Story Mapping](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/User-Story-Mapping)<br>
-[MVP](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Minimum-Viable-Product-(MVP))
 
 ## [Exploration](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Exploration)
 [Mock-Ups](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Mock-Ups)
+[MVP](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Minimum-Viable-Product-(MVP))
+
+
 
 ## Architecure
 [Design Principles](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Design-Principles)<br>

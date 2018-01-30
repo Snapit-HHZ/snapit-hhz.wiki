@@ -1,1 +1,1 @@
-The sensors send the information e.g. the NFC Tag Information to the gateway via common protocols and interfaces like ethernet, Serial or protocols like zigBee and BLE. The Gateway collects the data and communicate via Internet with the IoT Platform
+The sensors send the information e.g. the NFC Tag Information to the gateway via common protocols and interfaces like ethernet, Serial or protocols like zigBee and BLE. The Gateway collects the data and communicate via Internet with the IoT Platform we decided to use Cloud based 

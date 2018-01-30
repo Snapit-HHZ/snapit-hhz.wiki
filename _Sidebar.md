@@ -23,3 +23,5 @@
 [Communication Behaviour](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Communication-Behavior)
 
  ## [Evaluation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation)
+
+### [Presentation](https://github.com/Snapit-HHZ/snapit-hhz/files/1677381/SnapIt.Presentation.pptx)

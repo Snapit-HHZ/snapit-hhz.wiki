@@ -1,1 +1,1 @@
-The sensors send the Information e.g. the NFC Tag Information to the gateway
+The sensors send the information e.g. the NFC Tag Information to the gateway via common protocols and interfaces like ethernet, Serial or protocols like zigBee and BLE. 

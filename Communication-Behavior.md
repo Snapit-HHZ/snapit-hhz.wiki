@@ -11,3 +11,5 @@ The following sequenze diagram shows the message flow of the product removal and
 MQTT once stood for MQ Telemetry Transport and today defines an OASIS or ISO standard (ISO / IEC PRF 20922). MQTT is a lightweight publish / subscribe solution that lets users set up topics, deliver messages to clients (in the role of a publisher), and extract messages to other clients (in the role of a subscriber). A topic can be interpreted as a black board with a unique inventory number, with everyone having to sign up to publish information on the board, as well as those who want to read news.
 
 The central component of MQTT is a so-called MQTT broker, which manages the topics including the messages contained therein and regulates access to the topics. For data security there are appropriate mechanisms. This also applies to the Quality of Service (QoS).
+
+> https://www.heise.de/developer/artikel/Kommunikation-ueber-MQTT-3238975.html

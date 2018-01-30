@@ -1,0 +1,1 @@
+The sensors send the Information e.g. the NFC Tag Information to the gateway

@@ -5,7 +5,7 @@ In this phase the hypotheses for the prototype (MVP) should be validated. The re
 
 - _Users like to use the SnapIt vending machine_: This hypothesis is about the joy of use and we need to conduct interviews with the users in order to identify if they like the new system or how it can be improved. The questionnaire should contain a scale of satisfaction with the overall solution ranging from 1 to 5 in order to get quantified output. But more important is to ask what exactly they like about it or not. If the overall satisfaction is better than 3.5, it can be assumed that users like SnapIt. But the qualitative output is also important to analyze if this hypothesis is true or not.
 
--_SnapIt is profitable and rises revenue_: Here we compare the revenue of SnapIt with its cost to derive if the solution is profitable or not. We also have to compare the revenue and the cost to revenue and cost of the old vending machine to derive a detailed report about if SnapIt is economical or not. If not, the business model needs to be revised.
+- _SnapIt is profitable and rises revenue_: Here we compare the revenue of SnapIt with its cost to derive if the solution is profitable or not. We also have to compare the revenue and the cost to revenue and cost of the old vending machine to derive a detailed report about if SnapIt is economical or not. If not, the business model needs to be revised.
 
 **Data analysis** <br>
 In this phases the collected data should be analyzed: Some data was already analyzed when validating the hypothesis, but here the data about the revenue and the qualitative output of the user interviews must be analyzed significantly. 

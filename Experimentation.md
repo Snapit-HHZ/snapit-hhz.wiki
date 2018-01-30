@@ -1,11 +1,11 @@
 On the basis of the MVP that was defined using User Story Mapping in the Exploration phase, the next step is to create a prototype in a Living Lab. 
 
 **Living Lab Setup**
-The experimentation phase is conducted in a Living Lab environment. The specific environment for SnapIt is that of a business/ office environment, because this is the context of use that is intended for the MVP. 
+The experimentation phase is conducted in a Living Lab environment. The specific environment for SnapIt is that of a business / office environment, because this is the context of use that is intended for the MVP. 
 We would like to test the prototype first of all in the hallway of the Schwarz Group. Since it is a MVP, it can be assumed that vandalism or theft can be neglected for this first experimentation. Particularly as the buyer identifies himself beforehand, the inhibition threshold for fraud should be very high. 
 
 **Test Phase**
-We assume that a test phase of 8 weeks is a good time frame for testing our prototype: It will take some time until everybody in the office knows about the new product and how to use it. Besides it is important to observe the ongoing use: If people don't just want to test it, because it is new, but if they use it in their everyday life, because they like it. Before the test phase the prototype needs to be developed and after the conduction, the collected data needs to be analysed. So the whole experimentation phase takes longer than the test phase.
+We assume that a test phase of 8 weeks is a good time frame for testing our prototype: It will take some time until everybody in the office knows about the new product and how to use it. Besides it is important to observe the ongoing use: If people do not only want to test it, because it is new, but if they use it in their everyday life, because they like it. Before the test phase the prototype needs to be developed and after the conduction, the collected data needs to be analysed. So the whole experimentation phase takes longer than the test phase.
 
 
 **Data Collection**

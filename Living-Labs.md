@@ -8,13 +8,13 @@ A Living Lab is a research and innovation concept. Users are not only testers. T
 
 Source: [IoT Lessons](http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/14562/mod_resource/content/4/Projektaufgabe.pdf) <br>
 
-<strong>A definition of a living Lab</strong> <br>
+<strong>A definition of a Living Lab</strong> <br>
 "A Living Lab is collaboration of public-private-civic partnership in which stakeholders co-create new products, services, businesses and technologies in real life environments and virtual networks in multi-contextual spheres."
 
 Source: 
 <a href="http://www.alcotra-innovation.eu/progetto/doc/Short_guide_on_Living_Labs_and_some_good_practices.pdf">Alcotra Innovation</a>
 
-Our living lab process looks like this:
+Our Living Lab process looks like this:
 
 1. <strong><a href="https://github.com/Snapit-HHZ/snapit-hhz/wiki/Co-creation">Co Creation</a> </strong>
 <br><br> 

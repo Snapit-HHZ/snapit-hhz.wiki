@@ -11,7 +11,7 @@ We assume that a test phase of 8 weeks is a good time frame for testing our prot
 **Data Collection**
 We propose to formulate hypotheses in order to identify the data that needs to be collected.
 The first hypothesis is about the usage of SnapIt. Does our target group accept the new fridge as a new way for buying drinks at work? So the first hypothesis says: _Employees use SnapIt to buy their drinks at work._
-To test this we need to collect data about the number of bottles that were bought with the new machine and the generated revenue and compare it to historical data that was collected by the former vending machine. If more bottles are sold using the new fridge system than bottles that were bought with the old machine over a same period of time, the hypothesis can be validated. Of course employees need an intro to the new machine first.
+To test this we need to collect data about the number of bottles that were bought with the new machine and compare it to historical data that was collected by the former vending machine. If more bottles are sold using the new fridge system than bottles that were bought with the old machine over a same period of time, the hypothesis can be validated. Of course employees need an intro to the new machine first.
 
 The second hypothesis is that _users like to use the SnapIt vending machine._
 This is tested by conducting interviews with employees that have just used it and ask how they liked it. So we collect qualitative data.

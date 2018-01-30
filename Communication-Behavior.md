@@ -5,3 +5,4 @@ the following sequenze diagram shows the message flow of the authentication
 ![](https://user-images.githubusercontent.com/33895792/35559938-40996a84-05ac-11e8-90fc-dfb7f7df0b61.jpg)  
 
 the following sequenze diagram shows the message flow of the product removal and payment
+![](https://user-images.githubusercontent.com/33895792/35559956-52638c68-05ac-11e8-9ffd-a02d4f119091.jpg)

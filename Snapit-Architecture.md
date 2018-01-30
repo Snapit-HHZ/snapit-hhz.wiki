@@ -1,7 +1,7 @@
 
 ## The Architecture
 
-![](https://user-images.githubusercontent.com/33895792/35484747-a2bf06f0-0454-11e8-994e-11726b40c20d.png)
+![](https://user-images.githubusercontent.com/12093969/35564367-345ef8f2-05ba-11e8-8201-2ecb8bebb8fa.png)
 
 
 ### Components

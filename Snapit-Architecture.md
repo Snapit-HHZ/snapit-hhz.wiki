@@ -29,7 +29,7 @@ The NFC Reader identify the NFC tag of the smartwatch and send this information 
 _Display_ <br>
 The display, integrated in the door of the fridge, shows the system state. The user sees whether he is authenticated or whether the payment is done.
 
-**Sensors and Actuator for a later version**
+**Sensors and Actuator for a later version**<br>
 In a later version of SnapIt a reed contact (sensor) can be used to detect wether the door is oben or closed and then trigger an alarm. A buzzer (actuator) can be used to draw attention to a case of fraud or system failure.
 
 **IoT Plattform** <br>

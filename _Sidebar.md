@@ -25,3 +25,4 @@
  ## [Evaluation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation)
 
 ### [Presentation](https://github.com/Snapit-HHZ/snapit-hhz/files/1677381/SnapIt.Presentation.pptx)
+### [Video](https://www.dropbox.com/s/q32cs939o25r2fo/Video_SnapIt.mp4?dl=0)

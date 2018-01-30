@@ -1,8 +1,7 @@
 
 ## The Architecture
 
-![](https://user-images.githubusercontent.com/12093969/35564367-345ef8f2-05ba-11e8-8201-2ecb8bebb8fa.png)
-
+![](https://user-images.githubusercontent.com/12093969/35564441-6cac6636-05ba-11e8-971e-dfeb2371c397.png)
 
 ### Components
 The SnapIt architecture consists of different compontents

@@ -16,7 +16,7 @@ To test this we need to collect data about the number of bottles that were bough
 - The second hypothesis is that _users like to use the SnapIt vending machine._
 This is tested by conducting interviews with employees that have just used it and ask how they liked it. So we collect qualitative data.
 
-- The third hypothesis relates to our business model: _SnapIt rises revenue and it profitable._
+- The third hypothesis relates to our business model: _SnapIt is profitable and rises revenue_
 Here the cost must be contrasted with the revenue that is generated. Also the scaling potential needs to be calculated in order to evaluate SnapIt's profitability. The revenue of SnapIt needs to be compared with the revenue of the old vending machine.
 
 The prototype is developed such that it can validate or falsify our hypotheses. In our case we create a display placed on a fridge that is connected to paypal so that it can authorize the employee and subtract the prize of the drink from his or her account. We also need to equip the drinks with bar codes and the fridge with a scanner. We propose to implement the frontend that displays the user interfaces as well as the back end system with paypal. To integrate a stock system of the drinks in the backend is out of scope for the first MVP.

@@ -19,4 +19,10 @@ This is tested by conducting interviews with employees that have just used it an
 The third hypothesis relates to our business model: _Employees buy more drinks than before and the SnapIt system rises revenue._
 Here the cost must be contrasted with the revenue that is generated. Also the scaling potential needs to be calculated in order to evaluate SnapIt's profitability.
 
-The prototype is developed such that it can validate or falsify our hypotheses. In our case we create a display placed on a fridge that is connected to paypal so that it can authorize the employee and subtract the prize of the drink from his or her account. We also need to equip the drinks with bar codes and the fridge with a scanner. We propose to implement the frontend that displays the user interfaces as well as the back end system with paypal. To integrate a stock system of the drinks in the backend system would be out of scope for the first MVP.
+The prototype is developed such that it can validate or falsify our hypotheses. In our case we create a display placed on a fridge that is connected to paypal so that it can authorize the employee and subtract the prize of the drink from his or her account. We also need to equip the drinks with bar codes and the fridge with a scanner. We propose to implement the frontend that displays the user interfaces as well as the back end system with paypal. To integrate a stock system of the drinks in the backend is out of scope for the first MVP.
+
+To summarize the MVP needs to implement the following functions:
+- Scanning of a NFC tag of a credit card, iPhone, Applewatch... to recognize the user
+- User authorization with the Snap It Application
+- payment via paypal connection
+- Feedback to the user using a display on the frigde to inform the user when he or she is authorized and what he or she has bought

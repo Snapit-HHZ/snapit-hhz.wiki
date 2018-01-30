@@ -9,6 +9,7 @@
 [Product Vision Board of SnapIt](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Product-Vision-Board-of-SnapIT)<br>
 [Value Proposition Canvas](https://github.com/SnapIt-HHZ/snapit-hhz/wiki/Value-Proposition-Canvas) <br>
 [User Story Mapping](https://github.com/Snapit-HHZ/snapIt-hhz/wiki/User-Story-Mapping)<br>
+[Value Driver](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Value-Driver)<br>
 
 
 ## [Exploration](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Exploration) <br>

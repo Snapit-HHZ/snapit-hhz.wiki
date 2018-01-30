@@ -18,5 +18,6 @@
 
 ## [Experimentation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Experimentation)<br>
 [SnapIt Architecture](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Snapit-Architecture)<br>
+[Communication Behaviour](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Communication-Behavior)
 
  ## [Evaluation](https://github.com/Snapit-HHZ/snapit-hhz/wiki/Evaluation)
